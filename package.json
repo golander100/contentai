@@ -1,0 +1,49 @@
+{
+  "name": "contentai",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --exec ts-node --esm src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.5.0",
+    "@prisma/client": "^7.5.0",
+    "@remotion/cli": "^4.0.440",
+    "@remotion/player": "^4.0.440",
+    "@remotion/renderer": "^4.0.440",
+    "@temporalio/activity": "^1.15.0",
+    "@temporalio/client": "^1.15.0",
+    "@temporalio/worker": "^1.15.0",
+    "@temporalio/workflow": "^1.15.0",
+    "@types/node": "^25.5.0",
+    "aws-sdk": "^2.1693.0",
+    "axios": "^1.13.6",
+    "cheerio": "^1.2.0",
+    "dotenv": "^17.3.1",
+    "form-data": "^4.0.5",
+    "graphql": "^16.13.2",
+    "graphql-yoga": "^5.18.1",
+    "ioredis": "^5.10.1",
+    "nodemon": "^3.1.14",
+    "openai": "^6.33.0",
+    "pg": "^8.20.0",
+    "prisma": "^7.5.0",
+    "remotion": "^4.0.440",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0"
+  }
+}
